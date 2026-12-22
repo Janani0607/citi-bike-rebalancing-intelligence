@@ -12,10 +12,10 @@ opportunities using MySQL, Excel, Power Query, Power BI, and DAX.
 
   Field                       Details
   --------------------------- ------------------------------------------
-  **Student Code**            AF05370462
-  **Student Name**            JANANI EP
-  **Training Organization**   Anudip Foundation
-  **Course**                  Data and Business Analysis with AI
+  **Student Code**            AF05370462\
+  **Student Name**            JANANI EP\
+  **Training Organization**   Anudip Foundation\
+  **Course**                  Data and Business Analysis with AI\
   **Project Name**            Dock Stockout & Rebalancing Intelligence
 
 > Replace the bracketed placeholders with your correct details before
@@ -281,7 +281,7 @@ to share.
 
 ## Author
 
-**\JANANI EP**\
+**JANANI EP**\
 Student Code: AF05370462\
 Training Organization: Anudip Foundation\
 Course: Data and Business Analysis with AI
